@@ -4,3 +4,9 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .DS_Store
+
+.venv/
+__pycache__/
+*.pyc
+*.checkpoint.json
+setup_lab08.sh

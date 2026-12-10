@@ -1,0 +1,1 @@
+"""Inventory shop learner."""
